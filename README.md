@@ -1,7 +1,7 @@
 # Hi, I'm Shubham Modi 👋
 
 🎓 Graduate from IIT Delhi (Engineering Physics)  
-💻 Software Engineer | Machine Learning
+💻 Software Engineer | Machine Learning  
 🚀 Working around AI/ML, Backend Systems, and Scalable Applications  
 
 ---
