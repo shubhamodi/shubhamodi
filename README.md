@@ -6,6 +6,15 @@
 
 ---
 
+## Experience
+
+- **Software Engineer** — **HTL Co. Japan** *(Present)*
+- **Software Developer Intern** — **ISB Hyderabad** *(On-site)*
+  - Built a natural language geospatial query system using Agentic AI, LangChain, and LangGraph to retrieve agro-meteorological insights from satellite data across 5,000+ agricultural records.
+  - Developed a local social marketing platform deployed across 560+ retail outlets.
+  
+---
+
 ## 🧠 About Me
 
 - 🔭 Building **AI-powered systems, ML pipelines, and scalable backend architectures**
@@ -21,22 +30,22 @@
 **Languages:** Python, C++, Java, SQL, JavaScript, TypeScript  
 **Frameworks:** Node.js, Next.js, React.js, Django, LangChain  
 **ML:** PyTorch, Scikit-learn, OpenCV, YOLOv8  
-**Databases:** PostgreSQL, MongoDB, Redis  
-**Tools:** AWS, Linux, Git  
+**Databases:** PostgreSQL, MongoDB
+**Tools:** AWS, Linux, Git, Redis
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 AI Geospatial Agent
-- LangChain-based AI pipeline for geospatial analysis  
-- Processed **5000+ datasets** with real-time querying  
-- Voice interaction using OpenAI Whisper  
-
 ### 🔹 Ultrasound Gesture Classification
 - ML pipeline using PyTorch & Scikit-learn  
 - Multi-class classification on **80GB dataset**  
 - Feature engineering + model optimization  
+
+### 🔹 AI Geospatial Agent
+- LangChain-based AI pipeline for geospatial analysis  
+- Processed **5000+ datasets** with real-time querying  
+- Voice interaction using OpenAI Whisper  
 
 ### 🔹 Travel SaaS Platform
 - Full-stack app (Next.js, Node.js, PostgreSQL, Redis)  
